@@ -221,6 +221,7 @@ docs/                                    Supporting setup and design docs
 - [docs/WORKFLOW.md](docs/WORKFLOW.md): workflow explanation
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): architecture details
 - [docs/QDRANT.md](docs/QDRANT.md): Qdrant local, memory, and server modes
+- [docs/DOCKER_SETUP.md](docs/DOCKER_SETUP.md): Docker setup and end-to-end testing
 - [docs/DEMO_GUIDE.md](docs/DEMO_GUIDE.md): demo sequence and talk track
 
 ## Generated Files
